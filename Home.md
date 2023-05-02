@@ -3,8 +3,8 @@ Trabalho feito para a Análise de como 3 APPS de compra e venda funcionam: Merca
 ![Mercado Livre](https://github.com/Ruales7/AnaliseAPP/blob/main/Mercado%20Livre%201.jpg)
 ***
 
- ![OLX](https://github.com/Ruales7/AnaliseAPP/blob/main/OLX.png) 
+![Enjoei](https://github.com/Ruales7/AnaliseAPP/blob/main/enjoei.png)
 
 ***
 
-![Enjoei](https://github.com/Ruales7/AnaliseAPP/blob/main/enjoei.png)
+![OLX](https://github.com/Ruales7/AnaliseAPP/blob/main/OLX.png) 
