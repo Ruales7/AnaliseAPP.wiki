@@ -1,0 +1,1 @@
+**Todo conteúdo citado é online, offline nenhum deles funcionam.**
